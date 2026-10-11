@@ -8,8 +8,8 @@ const NAV_DATA = [
 const navDrawer = document.getElementById("navDrawer");
 navDrawer.innerHTML = NAV_DATA.map((item) => {
   return `
-  <li class="nav-entry relative font-normal text-base leading-150 text-nav max-lg:text-white hover:text-black">
-    <a href="#">${item}</a>
+  <li class="nav-entry relative leading-6 cursor-pointer font-normal text-base text-nav max-lg:text-white hover:text-black">
+    ${item}
   </li>
     `;
 }).join("");

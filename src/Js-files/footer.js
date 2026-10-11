@@ -17,7 +17,7 @@ footer.innerHTML = `
       .map(
         (section) => `
           <div class="max-w-max">
-            <h3 class="font-bold max-w-max text-base leading-150 text-white">
+            <h3 class="font-bold max-w-max text-base leading-150 text-pure">
               ${section.title}
             </h3>
             <ul class="flex flex-col gap-2 mt-3">

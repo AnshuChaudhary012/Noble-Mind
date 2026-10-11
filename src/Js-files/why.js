@@ -32,12 +32,12 @@ const VALUES_DATA = [
   {
     title: "Social Responsibility",
     description:
-      "Dedicate ourselves to uplifting communities, driving positive change, and promoting sustainable in both business and societal arenas.",
+      "Dedicate ourselves to uplifting communities, driving positive change, and promoting sustainable in both business possdf and societal arenas.",
   },
   {
     title: "Workplace Harmony",
     description:
-      " Create a nurturing and peaceful environment for our staff, fostering growth, well-being, and unity. We are than a team; we are a family.",
+      "Create a nurturing and peaceful environment for our staff, fostering <br> growth, well-being, and than . We are are than a team; we are a family.",
   },
 ];
 

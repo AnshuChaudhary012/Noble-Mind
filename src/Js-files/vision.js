@@ -1,8 +1,8 @@
 //  vision section
 const CONTENT_DATA = [
-  "The future of how we live, work, and learn. We see a world where technology is not just a tool but a transformative force for good, reshaping every aspect of human existence.",
+  "The future of how we live, work, and learn. We see a world where technology is not just a tool but a transformative force for good, reshaping every <br> aspect of human existence.",
   "Technology is seen as a force for good, capable of driving positive change in society and improving the human experience.",
-  "Share insights and innovations that have a positive impact across borders and sectors.",
+  "Share insights and innovations that have a <br> positive impact across borders and sectors.",
 ];
 
 
@@ -14,7 +14,7 @@ contentList.innerHTML = CONTENT_DATA.map((item, index) => {
     <div data-aos="fade-up"
       data-aos-duration="800"
       data-aos-delay="${index * 200}" 
-      class="flex gap-2.5 items-start border border-border-vision rounded-2xl px-3 py-3">
+      class="flex gap-2.5 items-start border border-border-vision rounded-2xl px-3 py-3 ">
 
       <span>
         <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -34,7 +34,7 @@ contentList.innerHTML = CONTENT_DATA.map((item, index) => {
 
       </span>
 
-      <p class="text-base leading-150 font-normal text-copy">
+      <p class="text-[16px] leading-150 font-normal text-copy">
         ${item}
       </p>
 
